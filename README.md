@@ -4,6 +4,9 @@
 
 **Python CLI tool for benchmarking public, city-level, and country-level DNS servers using a local SQLite database and real-time latency testing.**
 
+<img width="1000" height="737" alt="{EDA7287F-1136-483E-BF82-563FA90BBFA9}" src="https://github.com/user-attachments/assets/29ee480a-4104-492a-8659-52a307e37b55" />
+
+
 [![Language: Python](https://img.shields.io/badge/Language-Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Database: SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)

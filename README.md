@@ -6,7 +6,7 @@
 
 [![Language: Python](https://img.shields.io/badge/Language-Python%203-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Database: SQLite](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 [Overview](#-overview) • [Features](#-features) • [Project Structure](#-project-structure) • [Installation](#-installation) • [Usage](#-usage) • [License](#-license)
 
@@ -46,7 +46,7 @@ dnsbenchmark/
 │   └── utils.py           # Shared helper utilities
 ├── main.py                # Application entry point
 ├── requirements.txt       # Python dependencies
-├── LICENSE                # GNU GPLv3 License
+├── LICENSE                # MIT License
 └── README.md              # Project documentation
 ```
 
@@ -83,7 +83,7 @@ Select an option from the interactive menu (`TOP DNS`, `City DNS`, or `Country D
 
 ## 📄 License
 
-This project is licensed under the **GNU General Public License v3.0 (GPLv3)** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 <div align="center">
 

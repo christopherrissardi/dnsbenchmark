@@ -90,6 +90,6 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <div align="center">
 
-Made with ☕ by [**Christopher Rissardi**](https://github.com/christopherrissardi)
+Made by [**Christopher Rissardi**](https://github.com/christopherrissardi)
 
 </div>
